@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personagens – O Espetacular Homem-Aranha</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
+    :root {
+      --vermelho: #CC0000;
+      --azul-escuro: #0A0F2E;
+      --azul-medio: #132A6E;
+      --branco: #F0F0F0;
+      --cinza: #aaaaaa;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--azul-escuro); color: var(--branco); font-family: 'Inter', sans-serif; }
+
+    nav {
+      position: sticky; top: 0;
+      background: rgba(10,15,46,0.97);
+      border-bottom: 2px solid var(--vermelho);
+      padding: 14px 32px;
+      display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+      z-index: 100;
+    }
+    nav a { color: var(--branco); text-decoration: none; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; transition: color 0.2s; }
+    nav a:hover { color: var(--vermelho); }
+    .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: var(--vermelho); letter-spacing: 2px; }
+
+    .page-header {
+      background: linear-gradient(135deg, var(--azul-medio), var(--azul-escuro));
+      border-bottom: 2px solid rgba(204,0,0,0.3);
+      padding: 60px 32px 40px;
+      text-align: center;
+    }
+    .page-header .label { font-size: 0.75rem; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--vermelho); margin-bottom: 12px; }
+    .page-header h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: 4px; }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 60px 32px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .card:hover { transform: translateY(-6px); border-color: var(--vermelho); }
+    .card-head {
+      background: var(--azul-medio);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 4.5rem; padding: 40px;
+    }
+    .card-body { padding: 24px; }
+    .card-body .role { font-size: 0.75rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--vermelho); margin-bottom: 8px; }
+    .card-body h2 { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: 2px; margin-bottom: 10px; }
+    .card-body p { color: var(--cinza); font-size: 0.88rem; line-height: 1.7; }
+
+    .back-btn {
+      display: inline-block; margin-top: 40px;
+      background: var(--vermelho); color: #fff;
+      padding: 12px 28px; text-decoration: none;
+      font-weight: 700; font-size: 0.85rem; letter-spacing: 2px;
+      text-transform: uppercase; border-radius: 2px;
+      transition: background 0.2s;
+    }
+    .back-btn:hover { background: #ff1a1a; }
+
+    footer {
+      background: rgba(0,0,0,0.5); border-top: 2px solid var(--vermelho);
+      padding: 30px 32px; text-align: center; color: var(--cinza); font-size: 0.8rem;
+    }
+    footer a { color: var(--branco); text-decoration: none; margin: 0 12px; }
+    footer a:hover { color: var(--vermelho); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="../../index.html" class="nav-logo">🕷 Homem-Aranha</a>
+    <a href="../../index.html#sobre">Sobre</a>
+    <a href="../../index.html#personagens">Personagens</a>
+    <a href="../../index.html#episodios">Episódios</a>
+    <a href="../episodios/index.html">Temporadas</a>
+  </nav>
+
+  <div class="page-header">
+    <p class="label">Universo da Série</p>
+    <h1>Personagens</h1>
+  </div>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <div class="card-head">🕷️</div>
+        <div class="card-body">
+          <p class="role">Herói</p>
+          <h2>Peter Parker / Homem-Aranha</h2>
+          <p>Estudante de 16 anos do Colégio Midtown, gênio em ciências picado por uma aranha radioativa. Luta para equilibrar sua vida dupla enquanto aprende que "grandes poderes exigem grandes responsabilidades".</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">🟢</div>
+        <div class="card-body">
+          <p class="role">Vilão</p>
+          <h2>Norman Osborn / Duende Verde</h2>
+          <p>Magnata de OsCorp e pai do melhor amigo de Peter, Norman esconde um lado sombrio que explode como o Duende Verde, o antagonista mais devastador da série.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">⚡</div>
+        <div class="card-body">
+          <p class="role">Vilão</p>
+          <h2>Maxwell Dillon / Electro</h2>
+          <p>Eletricista que sofreu um acidente em laboratório e ganhou o poder de controlar e gerar eletricidade. Rápido, instável e com rancor profundo contra Spider-Man.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">🖤</div>
+        <div class="card-body">
+          <p class="role">Vilão</p>
+          <h2>Eddie Brock / Venom</h2>
+          <p>Antigo amigo de Peter Parker que se une à simbiose alienígena. Venom conhece todos os segredos do Homem-Aranha — tornando-o seu inimigo mais pessoal e perigoso.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">🦅</div>
+        <div class="card-body">
+          <p class="role">Vilão</p>
+          <h2>Adrian Toomes / Abutre</h2>
+          <p>Cientista idoso que usa um traje de tecnologia de ponta para voar e drenar a energia vital de suas vítimas. O primeiro grande vilão enfrentado pelo Homem-Aranha na série.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">❤️</div>
+        <div class="card-body">
+          <p class="role">Aliada</p>
+          <h2>Gwen Stacy</h2>
+          <p>Melhor amiga e interesse romântico de Peter, filha do Capitão Stacy. Inteligente e corajosa, é um dos pilares emocionais da história.</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="../../index.html" class="back-btn">← Voltar à Página Principal</a>
+  </div>
+
+  <footer>
+    <p>
+      <a href="../../index.html">Início</a>
+      <a href="../episodios/index.html">Temporadas</a>
+      <a href="mailto:dluz6809@gmail.com">📧 dluz6809@gmail.com</a>
+      <a href="tel:+5589994642875">📱 +55 89 9 9464-2875</a>
+    </p>
+    <p style="margin-top:10px;">© 2024 · Projeto Escolar · O Espetacular Homem-Aranha</p>
+  </footer>
+
+</body>
+</html>
